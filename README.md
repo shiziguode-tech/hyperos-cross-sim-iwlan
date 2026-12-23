@@ -1,6 +1,6 @@
 # HyperOS 通话辅助（Cross-SIM IWLAN）解锁
 
-[![License: Fuck Anthropic](https://img.shields.io/badge/License-Fuck%20Anthropic-red)](LICENSE)
+[![License: Fuck Anthropic](https://img.shields.io/badge/License-Fuck%20Anthropic-red)](Fuck%20Anthropic%20LICENSE)
 
 让小米 HyperOS 国行机在**没有 Wi-Fi** 时，SIM2 的 VoWiFi 借 SIM1 的移动数据注册上线（通话辅助 / 备用通话 / Backup Calling / C_IWLAN）。无需 root。
 
