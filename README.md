@@ -1,5 +1,7 @@
 # HyperOS 通话辅助（Cross-SIM IWLAN）解锁
 
+[![License: Fuck Anthropic](https://img.shields.io/badge/License-Fuck%20Anthropic-red)](LICENSE)
+
 让小米 HyperOS 国行机在**没有 Wi-Fi** 时，SIM2 的 VoWiFi 借 SIM1 的移动数据注册上线（通话辅助 / 备用通话 / Backup Calling / C_IWLAN）。无需 root。
 
 > Xiaomi HyperOS cross-SIM backup calling without root: make SIM2 VoWiFi register over SIM1 mobile data when no Wi-Fi is available. Fixes `cross_sim_calling_enabled` not being written by Xiaomi's call-assistance toggle, CarrierConfig cross-sim keys, and Qualcomm `cmd phone ciwlan enable`. Tested with ESTKme Max+ eUICC + Tello eSIM on Xiaomi 17 (China ROM). Keywords: HyperOS, Xiaomi, VoWiFi, Wi-Fi Calling, backup calling, cross-SIM, IWLAN, C_IWLAN, eSIM, eUICC, Tello, Pixel IMS, Shizuku, CarrierConfig.
