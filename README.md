@@ -96,7 +96,7 @@ CarrierConfig override 的 persistent 标志只给系统应用，shell 权限写
 
 ## 原理与代码
 
-- `src/Main.java`：xsim.jar 源码（MIT）。核心就是反射拿到 `isub` binder，调用 `setSubscriptionProperty`。
+- `src/Main.java`：xsim.jar 源码（Fuck Anthropic License）。核心就是反射拿到 `isub` binder，调用 `setSubscriptionProperty`。
 - `build.sh`：用 JDK 17 + android.jar + d8 重新构建 xsim.jar。
 - `cmd phone ciwlan` 是高通 QTI 在 Telephony 里加的 shell 命令（`svc ciwlan enable/disable [-s SLOT_ID]` 等价），用于 ADB 开关 C_IWLAN。
 
@@ -109,4 +109,4 @@ CarrierConfig override 的 persistent 标志只给系统应用，shell 权限写
 
 ## License
 
-MIT
+Fuck Anthropic License
