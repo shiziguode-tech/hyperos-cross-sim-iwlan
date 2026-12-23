@@ -82,6 +82,16 @@ scripts\restore.bat [SUB_ID] [SLOT_ID]
 ./scripts/restore.sh [SUB_ID] [SLOT_ID]
 ```
 
+### 让它重启后自动恢复（接近固定）
+
+CarrierConfig override 的 persistent 标志只给系统应用，shell 权限写不进去（`cmd phone cc set-value` 直接 Permission denied），不 root 无法真正写死。能做的是自动重应用：
+
+1. Pixel IMS 里打开「Re-apply settings automatically when Android forgets them」（默认开，在每个 SIM 的设置页）。Shizuku 运行后它会自动把备用通话等开关重新应用。注意：旧版本改的开关不被记住，要把开关再拨动一次才会被保存。
+2. Shizuku 设置里开「开机自启」（需先完成无线调试配对），否则重启后还得手动启动 Shizuku。
+3. Shizuku 和 Pixel IMS 都设为电池「无限制」，并在最近任务里锁定，避免 HyperOS 杀后台。
+
+2026-12-23 实测：无 Wi-Fi 时 VoWiFi 掉线，restore 脚本已重建 IWLAN（`MOBILE[IWLAN] CONNECTED`）但电话服务仍未注册，原因是 Pixel IMS 的「备用通话」被自动关掉了；重新打开后恢复。所以掉线时先查这个开关，再跑 restore。
+
 ## 原理与代码
 
 - `src/Main.java`：xsim.jar 源码（MIT）。核心就是反射拿到 `isub` binder，调用 `setSubscriptionProperty`。
